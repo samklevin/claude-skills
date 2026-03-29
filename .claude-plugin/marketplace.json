@@ -1,0 +1,19 @@
+{
+  "name": "sam-claude-skills",
+  "owner": {
+    "name": "Sam Levin",
+    "email": "slevindrums@gmail.com"
+  },
+  "metadata": {
+    "description": "A collection of Claude Code skills for cross-repo workflows",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "starter",
+      "source": "./plugins/starter",
+      "description": "Starter plugin with example skill",
+      "version": "0.1.0"
+    }
+  ]
+}
