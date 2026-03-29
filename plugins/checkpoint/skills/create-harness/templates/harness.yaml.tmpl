@@ -1,0 +1,28 @@
+harness: "{{HARNESS_NAME}}"
+description: "{{DESCRIPTION}}"
+created: "{{CREATED_DATE}}"
+
+# Whether to pause for user confirmation between tasks
+pause_between_tasks: true
+
+# Steps to execute for each task, in order
+steps: []
+# Example:
+#   - name: "understand"
+#     instruction: "Read the task and related code to understand what needs to be done"
+#   - name: "implement"
+#     instruction: "Make the code changes described in the task"
+#   - name: "verify"
+#     instruction: "Run tests and confirm the change works as expected"
+
+# Constraints that apply to all steps
+constraints: []
+# Example:
+#   - "Never modify files outside src/"
+#   - "Always run tests after making changes"
+
+# Conditions that must pass before a task can be marked done
+done_criteria: []
+# Example:
+#   - "All existing tests pass"
+#   - "New code has test coverage"

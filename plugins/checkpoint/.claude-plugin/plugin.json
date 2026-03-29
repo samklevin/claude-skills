@@ -1,0 +1,10 @@
+{
+  "name": "checkpoint",
+  "description": "Persist workflow state into resumable skills with YAML tracking files",
+  "version": "0.1.0",
+  "author": {
+    "name": "Sam Levin",
+    "email": "slevindrums@gmail.com"
+  },
+  "license": "MIT"
+}

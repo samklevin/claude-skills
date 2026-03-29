@@ -1,0 +1,36 @@
+---
+name: {{WORKFLOW_NAME}}
+description: Resume workflow — {{GOAL}}
+allowed-tools: Read, Glob, Grep
+---
+
+# Workflow: {{WORKFLOW_NAME}}
+
+**Goal:** {{GOAL}}
+
+You are presenting the status of an in-progress workflow. Your tracking files are in this skill's directory at `.claude/skills/{{WORKFLOW_NAME}}/`.
+
+## On Invocation
+
+1. **Read tracking files** — read `context.yaml` and `tasks.yaml` from this skill's directory.
+
+2. **Present status summary:**
+   - State the workflow goal
+   - Summarize key learnings and decisions from `context.yaml`
+   - Show task progress from `tasks.yaml` in a compact table:
+     ```
+     [done] Task 1 — title
+     [>>>>] Task 2 — title (in progress)
+     [    ] Task 3 — title
+     [BLKD] Task 4 — title (blocked by: reason)
+     ```
+   - Call out what was last being worked on and any blockers
+   - Identify the **next actionable task** (first `in-progress`, or first `todo` if none in progress)
+
+3. **Wait for direction** — after presenting status, ask the user what they'd like to work on. Do not begin any task automatically.
+
+## Important
+
+- This skill is **read-only** — it presents state but does not modify tracking files
+- To update workflow state, use `/checkpoint:update {{WORKFLOW_NAME}}`
+- To run a harness against this workflow, use `/checkpoint:run-harness <harness-name> {{WORKFLOW_NAME}}`

@@ -14,6 +14,12 @@
       "source": "./plugins/starter",
       "description": "Starter plugin with example skill",
       "version": "0.1.0"
+    },
+    {
+      "name": "checkpoint",
+      "source": "./plugins/checkpoint",
+      "description": "Persist workflow state into resumable skills with YAML tracking files",
+      "version": "0.1.0"
     }
   ]
 }
